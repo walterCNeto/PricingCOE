@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+# material do curso, DIEs de terceiros e cotações Bloomberg ficam fora do repositório
+material/
+*.xlsm
+*.xlsx
+*.pdf
+*.pptx
+
+.venv/
